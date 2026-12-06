@@ -1,4 +1,4 @@
-const CACHE = 'v3-ghost-yourself-game';
+const CACHE = 'v4-ghost-yourself-game';
 const CDN_CACHE = 'ghost-yourself-game-cdn-v1';
 const KEEP = [CACHE, CDN_CACHE];
 const CDN_PREFIXES = ['https://cdn.jsdelivr.net/npm/phaser@3.80.1/', 'https://fonts.googleapis.com/', 'https://fonts.gstatic.com/'];

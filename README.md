@@ -13,3 +13,11 @@
 ## التقنية
 - Phaser 3.80.1 عبر CDN (jsDelivr) + خط Cairo من Google Fonts.
 - التقدم والنجوم والإنجازات في `localStorage` — مفيش سيرفر ولا حسابات.
+
+<!-- muse-loop:2026-12-25_0229 -->
+## ملاحظات تطوير (حلقة محاكاة ثابتة 2026-12-19)
+
+- اعتماديات/روابط خارجية ظاهرة في النص: `cdn.jsdelivr.net`، `fonts.googleapis.com`، `fonts.gstatic.com`، `kenney.nl`، `mohamedelsayed16399-bit.github.io`، `opengameart.org`، `wa.me`. عند فشل أي منها (أوفلاين/حجب) تبقى الوظائف المحلية هي الأساس، ولا تُعتبر الميزة المعتمدة عليها متاحة.
+- يوجد service worker (`sw.js`) بذاكرة كاش وfallback عند انقطاع النت كما هو موثق داخل الملف نفسه (offline).
+- هذه الملاحظات من فحص نصي ثابت (static) في حلقة التطوير المستمر، وليست اختبار تشغيل.
+<!-- /muse-loop -->
